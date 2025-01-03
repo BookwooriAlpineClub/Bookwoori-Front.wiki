@@ -1,12 +1,12 @@
-# 전역 설정 (jest.setup.tsx)
+# Ⅰ. 전역 설정 (jest.setup.tsx)
 
-## Ⅰ. 전역 import
+## ⅰ. 전역 import
 
 ```ts
 import '@testing-library/jest-dom';
 ```
 
-## Ⅱ. 전역 환경설정
+## ⅱ. 전역 환경설정
 
 프로덕션과 동일한 환경을 구축한다. 테스트 시 여기서 정의한 `render()` 함수를 사용한다.
 
@@ -49,15 +49,15 @@ declare global {
 global.render = renderWithProviders;
 ```
 
-# 단위 테스트
+# Ⅱ. 단위 테스트
 
-## Ⅰ. 파일 이름
+## ⅰ. 파일 이름
 
 ```
 {컴포넌트 이름}.test.tsx
 ```
 
-## Ⅱ. 코드
+## ⅱ. 코드
 
 ### 1. 코드 구조
 
