@@ -8,8 +8,7 @@ import '@testing-library/jest-dom';
 
 ## 전역 환경설정
 
-프로덕션 DOM과 같은 환경을 구축한다.
-테스트 시 여기서 정의한 `render()` 함수를 사용한다.
+프로덕션과 동일한 환경을 구축한다. 테스트 시 여기서 정의한 `render()` 함수를 사용한다.
 
 ```ts
 import { RecoilRoot } from 'recoil';
