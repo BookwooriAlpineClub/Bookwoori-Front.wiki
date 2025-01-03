@@ -1,12 +1,12 @@
 # 전역 설정 (jest.setup.tsx)
 
-## 전역 import
+## Ⅰ. 전역 import
 
 ```ts
 import '@testing-library/jest-dom';
 ```
 
-## 전역 환경설정
+## Ⅱ. 전역 환경설정
 
 프로덕션과 동일한 환경을 구축한다. 테스트 시 여기서 정의한 `render()` 함수를 사용한다.
 
